@@ -72,7 +72,32 @@
     },
     {
       "source": "/thanksgiving-weekend-mattress-delivery-calgary-edmonton.html",
-      "destination": "/black-friday-mattress-deals-calgary-edmonton-2026.html",
+      "destination": "/calgary.html",
+      "permanent": true
+    },
+    {
+      "source": "/black-friday-sale-2026.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/black-friday-mattress-deals-calgary-edmonton-2026.html",
+      "destination": "/calgary.html",
+      "permanent": true
+    },
+    {
+      "source": "/black-friday-mattress-deals-red-deer-2026.html",
+      "destination": "/reddeer.html",
+      "permanent": true
+    },
+    {
+      "source": "/black-friday-boxing-day-mattress-vancouver-2026.html",
+      "destination": "/vancouver.html",
+      "permanent": true
+    },
+    {
+      "source": "/gta-black-friday-boxing-day-mattress-guide-2026.html",
+      "destination": "/toronto.html",
       "permanent": true
     }
   ],
